@@ -1,0 +1,11 @@
+---
+# Test inlocuire map
+mapping_test:
+    map_id: 1
+    my_map: true
+    bitmap: [0, 1]
+
+# Structuri inline simple
+inline_data:
+    - {name: Alex, age: 20}
+    - [1, 2, 3]

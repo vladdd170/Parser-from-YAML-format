@@ -1,0 +1,13 @@
+---
+# Test simplu: Numere vs String-uri
+values:
+    - 100
+    - '100'
+    - 5.5
+    - '5.5'
+
+# O lista simpla de cumparaturi
+shopping:
+    - apples
+    - 'bananas'
+    - bread
